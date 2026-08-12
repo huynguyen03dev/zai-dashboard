@@ -1,0 +1,3 @@
+# Copy this file to .dev.vars for local development (never commit .dev.vars).
+# Value only — do NOT include the "Bearer " prefix, the proxy adds it.
+ZAI_TOKEN=ey...your-real-token...
